@@ -1,0 +1,113 @@
+/*====GLOBAL RESET & BODY====*/
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  background-color: #f0f0f0;
+}
+
+/*====CARD STYLE====*/
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  object-fit: cover;
+  width: 100%;
+  height: 360px;
+}
+
+/*====Teks nama produk====*/
+.card-body .card-text {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+/*====Footer card====*/
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/*====Tombol di card====*/
+.card-footer .btn-group .btn {
+  min-width: 70px;
+  font-size: 0.8rem;
+}
+
+.btn {
+  cursor: pointer;
+}
+
+/*====Harga====*/
+.harga {
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+/*====RESPONSIVE GRID====*/
+@media (max-width: 576px) {
+  .card-img-top {
+    height: 280px;
+  }
+
+  .card-footer {
+    flex-direction: column;
+  }
+
+  .btn-group {
+    width: 100%;
+    display: flex;
+    gap: 6px;
+  }
+
+  .btn-group .btn {
+    flex: 1;
+  }
+
+  .harga {
+    margin-top: 20px;
+  }
+}
+
+/*====MODAL DETAIL====*/
+.modalImage img,
+.modalImage video {
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  height: auto;
+  border-radius: 1px;
+}
+
+/*====Judul modal====*/
+.modalTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/*====Harga modal====*/
+.modalHarga {
+  font-size: 1.2rem;
+  color: #d40000;
+  font-weight: 700;
+}
+
+/*====Tombol beli di modal====*/
+.btnBuyNow {
+  width: 100%;
+  font-size: 1rem;
+  padding: 12px;
+  font-weight: 600;
+}
